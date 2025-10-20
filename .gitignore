@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Datos generados
+data/transformed/
+results/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Modelos entrenados (opcional, pueden ser grandes)
+*.txt
+*.pkl
+*.joblib
+*.h5
+
+# Ignorar CSVs transformados pero NO el raw
+data/transformed/*.csv
+results/*.csv
+results/plots/*.png
+results/plots/*.jpg
+results/plots/*.pdf
+
+# Excepción: mantener el dataset raw
+!data/retail_store_inventory.csv
